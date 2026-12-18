@@ -10,19 +10,19 @@ A 12-key **Japanese flick input** keyboard plugin for [Expressive Keyboard](http
 
 Every kana key, tapped and flicked in all four directions.
 
-![All kana keys](docs/media/kana-keys.gif)
+![All kana keys](kana-keys.gif)
 
 ### Function keys
 
 Every non-letter key: backspace (with auto-repeat), cursor arrows, language switch, emoji panel, 小゛゜, punctuation, enter and ABC.
 
-![Function keys](docs/media/function-keys.gif)
+![Function keys](function-keys.gif)
 
 ### 空白 / 変換: ありがと → アリガト
 
 While text is being composed, the space key becomes **変換** and cycles through the candidates. Here the reading `ありがと` becomes `アリガト`.
 
-![Space key converting ありがと to アリガト](docs/media/convert-space.gif)
+![Space key converting ありがと to アリガト](convert-space.gif)
 
 ## Features
 
