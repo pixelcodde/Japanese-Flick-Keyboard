@@ -128,4 +128,4 @@ Issues and pull requests are welcome. Feel free to fork it and change anything.
 
 ## License
 
-[BSD Zero Clause License (0BSD)](LICENSE). Do whatever you want with this plugin; no credit is required. 
+[Creative Commons Zero License (CC0 1.0)](LICENSE). Do whatever you want with this plugin; no credit is required. 
